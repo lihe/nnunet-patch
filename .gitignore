@@ -114,3 +114,8 @@ ENV/
 *.model
 
 !documentation/assets/scribble_example.png
+# ROI test files and results (exclude from repository)
+test_roi_*.py
+demo_roi_*.py
+roi_results/
+test_output_roi/
